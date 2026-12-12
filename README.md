@@ -1,3 +1,21 @@
+> [!TIP]
+> **📢 推广｜把 ChatGPT / AI 机器人接进企业微信：以员工账号身份在外部群和客户私聊里自动回复**
+>
+> 官方群机器人只能往内部群推送，进不了客户所在的外部群；想让 AI 读到客户消息，还得先开通会话存档。如果你想把类似本项目的 AI 聊天机器人用在企业微信的客户服务和社群运营上，可以看看 [WeChatAPI Labs 企业微信 API 接口服务](https://wechatapilabs.com/zh/wecom/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd)：
+>
+> - **[企业微信外部群机器人](https://wechatapilabs.com/zh/solutions/wecom-external-group-bot/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd)**：以员工账号身份在客户外部群里读取群聊、@ 成员并自动回复
+> - **[企业微信智能客服](https://wechatapilabs.com/zh/solutions/customer-service/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd)**：AI 自动回复常见问题，复杂问题转人工，始终以原员工身份回复客户
+> - **[ChatGPT 接入微信与企业微信教程](https://wechatapilabs.com/zh/solutions/ai-bot/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd)**：大模型接入的整体架构和 Python 示例代码
+> - **[会话与聊天历史接口](https://wechatapilabs.com/zh/docs/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd#history-private)**：拉取单聊和群聊历史，**无需开通会话存档**
+> - **私有化部署**：部署在企业自己的服务器或云账号里，消息数据不经过第三方服务器
+>
+> 📖 [企业微信 API 接口文档](https://wechatapilabs.com/zh/docs/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd) ｜ 🤖 [OpenClaw 接入企业微信教程](https://wechatapilabs.com/zh/solutions/openclaw-wecom/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd) ｜ 💬 [免费试用 / 联系我们](https://wechatapilabs.com/zh/contact/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd)
+>
+> <sub>以上为推广内容，由 [WeChatAPI Labs](https://wechatapilabs.com/zh/?utm_source=wechatapis&utm_medium=github&utm_campaign=wechatbotcmd) 提供，与本项目无关，以下为项目原文。</sub>
+
+---
+
+
 ## 🌍 *[English](README-en.md) ∙ [简体中文](README.md)*
 
 # 微信机器人-WechatBotCMD 🤖
